@@ -1,6 +1,7 @@
 # Analysis code for the development and application of a qPCR assay targeting Indo-Pacific humpback dolphin eDNA 
 
-[![DOI](https://zenodo.org/badge/24961950.svg)](https://doi.org/10.5281/zenodo.24961950)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24961951.svg)](https://doi.org/10.5281/zenodo.24961950)
+
 
 # Contents
 
